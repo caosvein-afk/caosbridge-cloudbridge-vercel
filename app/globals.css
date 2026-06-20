@@ -1,0 +1,51 @@
+:root {
+  color-scheme: dark;
+  background: #111514;
+  color: #e4e9e4;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+}
+
+main {
+  width: min(760px, calc(100% - 40px));
+  margin: 64px auto;
+}
+
+h1 {
+  margin: 8px 0 16px;
+  font-size: clamp(2rem, 6vw, 4rem);
+}
+
+section {
+  margin-top: 28px;
+  padding: 18px 20px;
+  border: 1px solid #39413d;
+  border-radius: 8px;
+  background: #191e1c;
+}
+
+a,
+.eyebrow {
+  color: #efad4e;
+}
+
+.eyebrow {
+  font-size: 0.8rem;
+  font-weight: 700;
+  letter-spacing: 0.14em;
+}
+
+code {
+  color: #76d28c;
+}
+
+.footnote {
+  color: #a9b3ad;
+}
